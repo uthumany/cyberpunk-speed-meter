@@ -39,7 +39,6 @@ class CyberpunkSpeedApp(App):
 
     .metric-label {
         color: #00FFFF;
-        text-shadow: 2px 2px #FF00FF;
     }
 
     Button {
