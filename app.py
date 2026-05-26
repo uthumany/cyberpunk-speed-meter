@@ -27,7 +27,6 @@ class CyberpunkSpeedApp(App):
     Screen {
         background: #000000;
         color: #00FF00;
-        font-family: 'Courier New', Courier, monospace;
     }
 
     #hud {
